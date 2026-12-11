@@ -1,4 +1,4 @@
-# Destin Chandler Section1 Homework 
+# Destin Chandler Section 3 Homework 
 **Answer 1** A command line interfaceIt is a way to communicate with and control a computer by typing text commands instead of clicking buttons and navigating menus.**
 
 **Answer 2** A version control system is a tool that tracks and manages changes made to files, documents, and code over time. It allows developers to save different versions of their work and see what changes were made.Why do we need it?
